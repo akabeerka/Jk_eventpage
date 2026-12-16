@@ -1,0 +1,52 @@
+media:
+  input: uploads
+  output: /uploads
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: events
+    label: Veranstaltungen
+    type: file
+    path: data/events.json
+    list: true
+    fields:
+      - { name: title, label: Titel, type: string, required: true }
+      - { name: date, label: Datum, type: date, required: true, options: { format: yyyy-MM-dd } }
+      - { name: end_date, label: Enddatum (nur bei mehrtägigen Events), type: date, options: { format: yyyy-MM-dd } }
+      - { name: time, label: Uhrzeit, type: string, description: "z. B. 11:00–19:00" }
+      - { name: city, label: Stadt, type: string, required: true }
+      - { name: venue, label: Ort / Adresse, type: string }
+      - { name: category, label: Kategorie, type: select, options: { values: [Stadtfest, Markt, Weihnachtsmarkt, Familie, Kultur, Kulinarik] } }
+      - { name: description, label: Beschreibung, type: text }
+      - { name: image, label: Foto, type: image }
+      - { name: link, label: Link (optional), type: string }
+
+  - name: albums
+    label: Rückblicke (Fotoalben)
+    type: file
+    path: data/albums.json
+    list: true
+    fields:
+      - { name: title, label: Titel, type: string, required: true }
+      - { name: date, label: Datum, type: date, required: true, options: { format: yyyy-MM-dd } }
+      - { name: city, label: Stadt, type: string }
+      - { name: description, label: Kurzer Text, type: text }
+      - { name: photos, label: Fotos (das erste Foto ist das Titelbild), type: image, options: { multiple: { max: 80 }, unique: true } }
+
+  - name: settings
+    label: Einstellungen & Kontakt
+    type: file
+    path: data/settings.json
+    fields:
+      - { name: tagline, label: Untertitel neben dem Logo, type: string }
+      - { name: region, label: Region im Kopfbereich, type: string }
+      - { name: hero_title, label: Große Überschrift Startseite, type: string }
+      - { name: hero_text, label: Text unter der Überschrift, type: text }
+      - { name: hero_image, label: Großes Foto Startseite, type: image }
+      - { name: address, label: Adresse, type: string }
+      - { name: phone, label: Telefon, type: string }
+      - { name: mobile, label: Mobil, type: string }
+      - { name: email, label: E-Mail, type: string }
+      - { name: facebook, label: Facebook-Link (leer = ausblenden), type: string }
+      - { name: instagram, label: Instagram-Link (leer = ausblenden), type: string }
+      - { name: youtube, label: YouTube-Link (leer = ausblenden), type: string }
