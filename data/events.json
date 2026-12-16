@@ -1,0 +1,9 @@
+[
+  {"title":"Honnefer Wintermarkt","date":"2026-11-15","end_date":"2026-11-17","time":"11:00–19:00","city":"Bad Honnef","venue":"Marktplatz","category":"Markt","description":"Winterlicher Markt mit Kunsthandwerk, Glühwein und regionalen Leckereien.","image":"/uploads/altstadt.jpg","link":""},
+  {"title":"Gourmetmarkt Rhein-Sieg","date":"2026-11-29","time":"12:00–20:00","city":"Bad Honnef","venue":"Innenstadt","category":"Kulinarik","description":"Feinkost, regionale Erzeuger und Streetfood.","image":"/uploads/fingerfood.jpg","link":""},
+  {"title":"Advents-Stadtfest","date":"2026-12-13","time":"13:00–20:00","city":"Bad Honnef","venue":"Kurpark","category":"Weihnachtsmarkt","description":"Adventsstimmung im Kurpark mit Musik, Lichtern und Programm für Kinder.","image":"/uploads/hero-markt.jpg","link":""},
+  {"title":"Winterwaldabend","date":"2026-12-19","time":"16:00–22:00","city":"Bad Honnef","venue":"Marktplatz","category":"Familie","description":"Lichter, Musik und Glühwein – der stimmungsvolle Winterabend.","image":"/uploads/feuerwerk.jpg","link":""},
+  {"title":"Weihnachtsmarkt Burg Wissem","date":"2026-12-20","time":"12:00–19:00","city":"Troisdorf","venue":"Burg Wissem","category":"Weihnachtsmarkt","description":"Adventsmarkt im Burghof – für die ganze Familie.","image":"","link":""},
+  {"title":"Gourmetmarkt Hennef","date":"2027-03-20","end_date":"2027-03-21","time":"11:00–18:00","city":"Hennef","venue":"Innenstadt","category":"Kulinarik","description":"Genuss unter freiem Himmel.","image":"/uploads/fingerfood.jpg","link":""},
+  {"title":"Rosenfest","date":"2027-06-12","time":"11:00–19:00","city":"Bad Honnef","venue":"Innenstadt","category":"Stadtfest","description":"Das Bad Honnefer Rosenfest mit Blumenmarkt, Bühne und Kinderprogramm.","image":"/uploads/buehne.jpg","link":""}
+]

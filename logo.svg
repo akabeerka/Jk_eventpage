@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="JK Agentur">
+  <defs><clipPath id="jkc"><circle cx="50" cy="50" r="50"/></clipPath></defs>
+  <g clip-path="url(#jkc)">
+    <circle cx="50" cy="50" r="50" fill="#b0321a"/>
+    <path fill="#fff" d="M9 -10 L31 -10 L45 68 C46 84 37 92 26 97 L-5 102 L-5 81 L12 80 C22 79 28 77 27 70 Z"/>
+    <path fill="#fff" d="M40.5 22 L56 18 L63 45 L79 6 L94 13 L81 40 L104 64 L93 83 L68 57 L69 83 L54.5 87 Z"/>
+  </g>
+</svg>
